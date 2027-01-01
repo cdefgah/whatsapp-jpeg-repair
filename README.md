@@ -1,6 +1,6 @@
 # WhatsApp Jpeg Image Repair
 
-## version 3.0.1 (released on March 11, 2026)
+## version 3.0.2 (released on January 1, 2027)
 
 [What's new](https://github.com/cdefgah/whatsapp-jpeg-repair/blob/master/CHANGELOG.md)
 
