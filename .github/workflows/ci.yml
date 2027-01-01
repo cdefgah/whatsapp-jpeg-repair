@@ -3,7 +3,7 @@ name: Build and Release
 on:
   push:
     tags:
-      - "v*.*.*" # will trigger when a tag is pushed, like v3.0.1
+      - "v*.*.*" # will trigger when a tag is pushed, like v3.0.2
 
 jobs:
   test-and-prep:
@@ -98,7 +98,7 @@ jobs:
         id: get_version
         shell: bash
         run: |
-          # Converting v3.0.1 to 3_0_1
+          # Converting vx.x.x to x_x_x
           VERSION_CLEAN=$(echo ${{ github.ref_name }} | sed 's/^v//' | tr '.' '_')
           echo "VERSION_CLEAN=$VERSION_CLEAN" >> $GITHUB_ENV
 
@@ -142,9 +142,9 @@ jobs:
 
       - name: Prepare Version Strings
         run: |
-          # VERSION_CLEAN for file names (3_0_0)
+          # VERSION_CLEAN for file names (x_x_x)
           echo "VERSION_CLEAN=$(echo ${{ github.ref_name }} | sed 's/^v//' | tr '.' '_')" >> $GITHUB_ENV
-          # VERSION_DISPLAY for title (3.0.0)
+          # VERSION_DISPLAY for title (x.x.x)
           echo "VERSION_DISPLAY=$(echo ${{ github.ref_name }} | sed 's/^v//')" >> $GITHUB_ENV
 
       - name: Generate Release Table

@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.2] - 2027-01-01
+
+### Changed
+
+- Updated golang.org/x/text dependency version to fix a vulnerability that could trigger an infinite loop on certain UTF-8 inputs.
+
 ## [3.0.1] - 2026-03-11
 
 ### Changed
