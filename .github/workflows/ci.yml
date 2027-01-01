@@ -3,7 +3,7 @@ name: Build and Release
 on:
   push:
     tags:
-      - "v*.*.*" # will trigger when a tag is pushed, like v3.0.2
+      - "v*.*.*" # will trigger build and release action when a tag is pushed, like v3.0.2. Note, that ci.yml should be included to the commit with this tag.
 
 jobs:
   test-and-prep:
